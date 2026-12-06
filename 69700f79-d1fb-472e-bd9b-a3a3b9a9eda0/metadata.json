@@ -1,11 +1,15 @@
 [
   {
-    "description": "Pone Biometrics OFFPAD Authenticator",
+    "description": "OFFPAD+",
     "mds_entry": {
       "aaguid": "69700f79-d1fb-472e-bd9b-a3a3b9a9eda0",
       "metadataStatement": {
         "aaguid": "69700f79-d1fb-472e-bd9b-a3a3b9a9eda0",
         "attachmentHint": [
+          "external",
+          "wired",
+          "wireless",
+          "nfc",
           "bluetooth"
         ],
         "attestationRootCertificates": [
@@ -15,8 +19,9 @@
           "basic_full"
         ],
         "authenticationAlgorithms": [
-          "secp256r1_ecdsa_sha256_raw",
-          "rsassa_pss_sha256_raw"
+          "rsassa_pss_sha256_raw",
+          "rsassa_pkcsv15_sha256_raw",
+          "secp256r1_ecdsa_sha256_raw"
         ],
         "authenticatorGetInfo": {
           "aaguid": "69700f79d1fb472ebd9ba3a3b9a9eda0",
@@ -28,29 +33,47 @@
             {
               "alg": -37,
               "type": "public-key"
+            },
+            {
+              "alg": -257,
+              "type": "public-key"
             }
           ],
+          "certifications": {
+            "FIDO": 1
+          },
           "extensions": [
+            "credBlob",
             "hmac-secret",
-            "credProtect"
+            "credProtect",
+            "largeBlobKey",
+            "minPinLength"
           ],
           "firmwareVersion": 2,
           "forcePINChange": true,
+          "maxCredBlobLength": 128,
           "maxMsgSize": 1024,
+          "maxRPIDsForSetMinPINLength": 5,
+          "maxSerializedLargeBlobArray": 1024,
           "minPINLength": 4,
           "options": {
             "alwaysUv": false,
             "authnrCfg": true,
-            "clientPin": true,
+            "bioEnroll": false,
+            "clientPin": false,
             "credMgmt": true,
+            "credentialMgmtPreview": true,
+            "largeBlobs": true,
             "makeCredUvNotRqd": true,
             "pinUvAuthToken": true,
             "plat": false,
             "rk": true,
             "setMinPINLength": true,
             "up": true,
+            "userVerificationMgmtPreview": false,
             "uv": false,
-            "uvAcfg": true
+            "uvAcfg": true,
+            "uvBioEnroll": true
           },
           "pinUvAuthProtocols": [
             1,
@@ -65,12 +88,13 @@
           "uvModality": 2051,
           "versions": [
             "FIDO_2_0",
-            "FIDO_2_1"
+            "FIDO_2_1",
+            "FIDO_2_1_PRE"
           ]
         },
         "authenticatorVersion": 2,
         "cryptoStrength": 128,
-        "description": "Pone Biometrics OFFPAD Authenticator",
+        "description": "OFFPAD+",
         "friendlyNames": {
           "en-US": "Pone Biometrics OFFPAD Authenticator"
         },
@@ -93,23 +117,25 @@
         "upv": [
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           },
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           }
         ],
         "userVerificationDetails": [
           [
             {
-              "userVerificationMethod": "presence_internal"
+              "userVerificationMethod": "passcode_external"
             },
+            {
+              "userVerificationMethod": "presence_internal"
+            }
+          ],
+          [
             {
               "userVerificationMethod": "fingerprint_internal"
-            },
-            {
-              "userVerificationMethod": "passcode_external"
             }
           ]
         ]
@@ -136,6 +162,10 @@
     "metadataStatement": {
       "aaguid": "69700f79-d1fb-472e-bd9b-a3a3b9a9eda0",
       "attachmentHint": [
+        "external",
+        "wired",
+        "wireless",
+        "nfc",
         "bluetooth"
       ],
       "attestationRootCertificates": [
@@ -145,8 +175,9 @@
         "basic_full"
       ],
       "authenticationAlgorithms": [
-        "secp256r1_ecdsa_sha256_raw",
-        "rsassa_pss_sha256_raw"
+        "rsassa_pss_sha256_raw",
+        "rsassa_pkcsv15_sha256_raw",
+        "secp256r1_ecdsa_sha256_raw"
       ],
       "authenticatorGetInfo": {
         "aaguid": "69700f79d1fb472ebd9ba3a3b9a9eda0",
@@ -158,29 +189,47 @@
           {
             "alg": -37,
             "type": "public-key"
+          },
+          {
+            "alg": -257,
+            "type": "public-key"
           }
         ],
+        "certifications": {
+          "FIDO": 1
+        },
         "extensions": [
+          "credBlob",
           "hmac-secret",
-          "credProtect"
+          "credProtect",
+          "largeBlobKey",
+          "minPinLength"
         ],
         "firmwareVersion": 2,
         "forcePINChange": true,
+        "maxCredBlobLength": 128,
         "maxMsgSize": 1024,
+        "maxRPIDsForSetMinPINLength": 5,
+        "maxSerializedLargeBlobArray": 1024,
         "minPINLength": 4,
         "options": {
           "alwaysUv": false,
           "authnrCfg": true,
-          "clientPin": true,
+          "bioEnroll": false,
+          "clientPin": false,
           "credMgmt": true,
+          "credentialMgmtPreview": true,
+          "largeBlobs": true,
           "makeCredUvNotRqd": true,
           "pinUvAuthToken": true,
           "plat": false,
           "rk": true,
           "setMinPINLength": true,
           "up": true,
+          "userVerificationMgmtPreview": false,
           "uv": false,
-          "uvAcfg": true
+          "uvAcfg": true,
+          "uvBioEnroll": true
         },
         "pinUvAuthProtocols": [
           1,
@@ -195,12 +244,13 @@
         "uvModality": 2051,
         "versions": [
           "FIDO_2_0",
-          "FIDO_2_1"
+          "FIDO_2_1",
+          "FIDO_2_1_PRE"
         ]
       },
       "authenticatorVersion": 2,
       "cryptoStrength": 128,
-      "description": "Pone Biometrics OFFPAD Authenticator",
+      "description": "OFFPAD+",
       "friendlyNames": {
         "en-US": "Pone Biometrics OFFPAD Authenticator"
       },
@@ -223,27 +273,29 @@
       "upv": [
         {
           "major": 1,
-          "minor": 1
+          "minor": 0
         },
         {
           "major": 1,
-          "minor": 0
+          "minor": 1
         }
       ],
       "userVerificationDetails": [
         [
           {
-            "userVerificationMethod": "presence_internal"
+            "userVerificationMethod": "passcode_external"
           },
+          {
+            "userVerificationMethod": "presence_internal"
+          }
+        ],
+        [
           {
             "userVerificationMethod": "fingerprint_internal"
-          },
-          {
-            "userVerificationMethod": "passcode_external"
           }
         ]
       ]
     },
-    "name": "Pone Biometrics OFFPAD Authenticator"
+    "name": "OFFPAD+"
   }
 ]

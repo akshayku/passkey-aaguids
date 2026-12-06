@@ -18,9 +18,9 @@
           "basic_full"
         ],
         "authenticationAlgorithms": [
-          "secp256r1_ecdsa_sha256_raw",
+          "secp384r1_ecdsa_sha384_raw",
           "ed25519_eddsa_sha512_raw",
-          "secp384r1_ecdsa_sha384_raw"
+          "secp256r1_ecdsa_sha256_raw"
         ],
         "authenticatorGetInfo": {
           "aaguid": "ce6bf97f9f694ba7903297adc6ca5cf1",
@@ -178,9 +178,9 @@
         "basic_full"
       ],
       "authenticationAlgorithms": [
-        "secp256r1_ecdsa_sha256_raw",
+        "secp384r1_ecdsa_sha384_raw",
         "ed25519_eddsa_sha512_raw",
-        "secp384r1_ecdsa_sha384_raw"
+        "secp256r1_ecdsa_sha256_raw"
       ],
       "authenticatorGetInfo": {
         "aaguid": "ce6bf97f9f694ba7903297adc6ca5cf1",

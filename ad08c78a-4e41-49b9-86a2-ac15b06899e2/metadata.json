@@ -21,9 +21,9 @@
           "basic_full"
         ],
         "authenticationAlgorithms": [
+          "secp256r1_ecdsa_sha256_raw",
           "secp384r1_ecdsa_sha384_raw",
-          "ed25519_eddsa_sha512_raw",
-          "secp256r1_ecdsa_sha256_raw"
+          "ed25519_eddsa_sha512_raw"
         ],
         "authenticatorGetInfo": {
           "aaguid": "ad08c78a4e4149b986a2ac15b06899e2",
@@ -132,9 +132,6 @@
           ],
           [
             {
-              "userVerificationMethod": "presence_internal"
-            },
-            {
               "caDesc": {
                 "base": 64,
                 "blockSlowdown": 0,
@@ -142,26 +139,13 @@
                 "minLength": 4
               },
               "userVerificationMethod": "passcode_external"
-            }
-          ],
-          [
-            {
-              "baDesc": {
-                "blockSlowdown": 0,
-                "iAPARThreshold": 0.0,
-                "maxRetries": 5,
-                "maxTemplates": 5,
-                "selfAttestedFAR": 0.0,
-                "selfAttestedFRR": 0.0
-              },
-              "userVerificationMethod": "fingerprint_internal"
-            }
-          ],
-          [
-            {
-              "userVerificationMethod": "presence_internal"
             },
             {
+              "userVerificationMethod": "presence_internal"
+            }
+          ],
+          [
+            {
               "baDesc": {
                 "blockSlowdown": 0,
                 "iAPARThreshold": 0.0,
@@ -171,6 +155,22 @@
                 "selfAttestedFRR": 0.0
               },
               "userVerificationMethod": "fingerprint_internal"
+            }
+          ],
+          [
+            {
+              "baDesc": {
+                "blockSlowdown": 0,
+                "iAPARThreshold": 0.0,
+                "maxRetries": 5,
+                "maxTemplates": 5,
+                "selfAttestedFAR": 0.0,
+                "selfAttestedFRR": 0.0
+              },
+              "userVerificationMethod": "fingerprint_internal"
+            },
+            {
+              "userVerificationMethod": "presence_internal"
             }
           ],
           [
@@ -227,9 +227,9 @@
         "basic_full"
       ],
       "authenticationAlgorithms": [
+        "secp256r1_ecdsa_sha256_raw",
         "secp384r1_ecdsa_sha384_raw",
-        "ed25519_eddsa_sha512_raw",
-        "secp256r1_ecdsa_sha256_raw"
+        "ed25519_eddsa_sha512_raw"
       ],
       "authenticatorGetInfo": {
         "aaguid": "ad08c78a4e4149b986a2ac15b06899e2",
@@ -338,9 +338,6 @@
         ],
         [
           {
-            "userVerificationMethod": "presence_internal"
-          },
-          {
             "caDesc": {
               "base": 64,
               "blockSlowdown": 0,
@@ -348,26 +345,13 @@
               "minLength": 4
             },
             "userVerificationMethod": "passcode_external"
-          }
-        ],
-        [
-          {
-            "baDesc": {
-              "blockSlowdown": 0,
-              "iAPARThreshold": 0.0,
-              "maxRetries": 5,
-              "maxTemplates": 5,
-              "selfAttestedFAR": 0.0,
-              "selfAttestedFRR": 0.0
-            },
-            "userVerificationMethod": "fingerprint_internal"
-          }
-        ],
-        [
-          {
-            "userVerificationMethod": "presence_internal"
           },
           {
+            "userVerificationMethod": "presence_internal"
+          }
+        ],
+        [
+          {
             "baDesc": {
               "blockSlowdown": 0,
               "iAPARThreshold": 0.0,
@@ -377,6 +361,22 @@
               "selfAttestedFRR": 0.0
             },
             "userVerificationMethod": "fingerprint_internal"
+          }
+        ],
+        [
+          {
+            "baDesc": {
+              "blockSlowdown": 0,
+              "iAPARThreshold": 0.0,
+              "maxRetries": 5,
+              "maxTemplates": 5,
+              "selfAttestedFAR": 0.0,
+              "selfAttestedFRR": 0.0
+            },
+            "userVerificationMethod": "fingerprint_internal"
+          },
+          {
+            "userVerificationMethod": "presence_internal"
           }
         ],
         [

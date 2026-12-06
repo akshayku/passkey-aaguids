@@ -16,9 +16,9 @@
           "basic_full"
         ],
         "authenticationAlgorithms": [
-          "secp384r1_ecdsa_sha384_raw",
           "ed25519_eddsa_sha512_raw",
-          "secp256r1_ecdsa_sha256_raw"
+          "secp256r1_ecdsa_sha256_raw",
+          "secp384r1_ecdsa_sha384_raw"
         ],
         "authenticatorGetInfo": {
           "aaguid": "9ff4cc6561544fffba099e2af7882ad2",
@@ -121,6 +121,9 @@
           ],
           [
             {
+              "userVerificationMethod": "presence_internal"
+            },
+            {
               "caDesc": {
                 "base": 64,
                 "blockSlowdown": 0,
@@ -128,9 +131,6 @@
                 "minLength": 6
               },
               "userVerificationMethod": "passcode_external"
-            },
-            {
-              "userVerificationMethod": "presence_internal"
             }
           ],
           [
@@ -182,9 +182,9 @@
         "basic_full"
       ],
       "authenticationAlgorithms": [
-        "secp384r1_ecdsa_sha384_raw",
         "ed25519_eddsa_sha512_raw",
-        "secp256r1_ecdsa_sha256_raw"
+        "secp256r1_ecdsa_sha256_raw",
+        "secp384r1_ecdsa_sha384_raw"
       ],
       "authenticatorGetInfo": {
         "aaguid": "9ff4cc6561544fffba099e2af7882ad2",
@@ -287,6 +287,9 @@
         ],
         [
           {
+            "userVerificationMethod": "presence_internal"
+          },
+          {
             "caDesc": {
               "base": 64,
               "blockSlowdown": 0,
@@ -294,9 +297,6 @@
               "minLength": 6
             },
             "userVerificationMethod": "passcode_external"
-          },
-          {
-            "userVerificationMethod": "presence_internal"
           }
         ],
         [

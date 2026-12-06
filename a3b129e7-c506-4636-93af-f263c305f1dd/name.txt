@@ -1,1 +1,1 @@
-KeltKey
+KeltKey for Android, passkeys bound to the phone, with every key kept in its StrongBox security chip or trusted execution environment

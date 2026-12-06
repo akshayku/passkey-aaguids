@@ -85,10 +85,10 @@
         "userVerificationDetails": [
           [
             {
-              "userVerificationMethod": "presence_internal"
+              "userVerificationMethod": "none"
             },
             {
-              "userVerificationMethod": "none"
+              "userVerificationMethod": "presence_internal"
             },
             {
               "userVerificationMethod": "fingerprint_internal"
@@ -199,10 +199,10 @@
       "userVerificationDetails": [
         [
           {
-            "userVerificationMethod": "presence_internal"
+            "userVerificationMethod": "none"
           },
           {
-            "userVerificationMethod": "none"
+            "userVerificationMethod": "presence_internal"
           },
           {
             "userVerificationMethod": "fingerprint_internal"

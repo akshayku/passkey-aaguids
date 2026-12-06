@@ -1,0 +1,80 @@
+[
+  {
+    "description": "EasyFire Vault",
+    "mds_entry": {
+      "aaguid": "92d6c4cf-32de-4a16-840d-32b6d151140e",
+      "metadataStatement": {
+        "aaguid": "92d6c4cf-32de-4a16-840d-32b6d151140e",
+        "attestationRootCertificates": [],
+        "attestationTypes": [
+          "none"
+        ],
+        "authenticationAlgorithms": [
+          "secp256r1_ecdsa_sha256_raw"
+        ],
+        "authenticatorVersion": 1,
+        "description": "EasyFire Vault",
+        "friendlyNames": {
+          "en-US": "EasyFire Vault"
+        },
+        "keyProtection": [
+          "software"
+        ],
+        "legalHeader": "Submission of this statement and retrieval and use of this statement indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/.",
+        "matcherProtection": [
+          "software"
+        ],
+        "multiDeviceCredentialSupport": "implicit",
+        "protocolFamily": "fido2",
+        "providerLogoDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjx0aXRsZT5FYXN5RmlyZSBWYXVsdDwvdGl0bGU+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJ0aWxlIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTgyMTNiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYwODBmIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InJpbSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZDM2YiIvPjxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI2ZmN2ExYSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmMmQ0ZiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJmbGFtZSIgeDE9IjAiIHkxPSIxIiB4Mj0iMCIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmM2EzYSIvPjxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI2ZmOGExZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZTI3YSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJjb3JlIiB4MT0iMCIgeTE9IjEiIHgyPSIwIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZiMTNkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmNGM0Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMjQiIHk9IjI0IiB3aWR0aD0iOTc2IiBoZWlnaHQ9Ijk3NiIgcng9IjIwOCIgZmlsbD0idXJsKCN0aWxlKSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxMiA1MjMpIHNjYWxlKDEuMTMpIHRyYW5zbGF0ZSgtNTEyIC01MjMpIHNrZXdYKC01KSB0cmFuc2xhdGUoNDYgMCkiPjxwYXRoIGQ9Ik01MTIgMTk2IEw3NjggMjc2IFE3ODIgMjgxIDc4MiAyOTYgTDc4MiA1MjAgUTc4MiA3MjggNTEyIDg1MCBRMjQyIDcyOCAyNDIgNTIwIEwyNDIgMjk2IFEyNDIgMjgxIDI1NiAyNzYgWiIKICAgICAgZmlsbD0iIzBiMGYxYyIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9InVybCgjcmltKSIgc3Ryb2tlLXdpZHRoPSI2NCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxnPjxwYXRoIGQ9Ik01MzAgMjk2IEM1NTIgMzgyIDY1MCA0MzIgNjUyIDU3MiBDNjU0IDY2MCA1OTAgNzI4IDUxMiA3MjggQzQzNCA3MjggMzcwIDY2MiAzNzIgNTc2IEMzNzQgNTA2IDQxMiA0NzAgNDM4IDQwMiBDNDU2IDQ1NiA0NzAgNDc4IDQ5NCA0OTIgQzQ4NiA0MjAgNDk4IDM1MiA1MzAgMjk2IFoiCiAgICAgICAgZmlsbD0idXJsKCNmbGFtZSkiLz48cGF0aCBkPSJNNTE4IDQzOCBDNTM2IDQ4NiA1OTYgNTIyIDU5NiA2MDIgQzU5NiA2NTQgNTU4IDY5MiA1MTIgNjkyIEM0NjYgNjkyIDQyOCA2NTQgNDI4IDYwNCBDNDI4IDU1OCA0NTIgNTM2IDQ2NiA1MDAgQzQ3NiA1MzAgNDg4IDU0NCA1MDQgNTUyIEM1MDAgNTEyIDUwNCA0NzAgNTE4IDQzOCBaIiBmaWxsPSJ1cmwoI2NvcmUpIi8+PC9nPjwvZz48L3N2Zz4=",
+        "providerLogoLight": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjx0aXRsZT5FYXN5RmlyZSBWYXVsdDwvdGl0bGU+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJ0aWxlIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTgyMTNiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYwODBmIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InJpbSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZDM2YiIvPjxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI2ZmN2ExYSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmMmQ0ZiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJmbGFtZSIgeDE9IjAiIHkxPSIxIiB4Mj0iMCIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmM2EzYSIvPjxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI2ZmOGExZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZTI3YSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJjb3JlIiB4MT0iMCIgeTE9IjEiIHgyPSIwIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZiMTNkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmNGM0Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMjQiIHk9IjI0IiB3aWR0aD0iOTc2IiBoZWlnaHQ9Ijk3NiIgcng9IjIwOCIgZmlsbD0idXJsKCN0aWxlKSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxMiA1MjMpIHNjYWxlKDEuMTMpIHRyYW5zbGF0ZSgtNTEyIC01MjMpIHNrZXdYKC01KSB0cmFuc2xhdGUoNDYgMCkiPjxwYXRoIGQ9Ik01MTIgMTk2IEw3NjggMjc2IFE3ODIgMjgxIDc4MiAyOTYgTDc4MiA1MjAgUTc4MiA3MjggNTEyIDg1MCBRMjQyIDcyOCAyNDIgNTIwIEwyNDIgMjk2IFEyNDIgMjgxIDI1NiAyNzYgWiIKICAgICAgZmlsbD0iIzBiMGYxYyIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9InVybCgjcmltKSIgc3Ryb2tlLXdpZHRoPSI2NCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxnPjxwYXRoIGQ9Ik01MzAgMjk2IEM1NTIgMzgyIDY1MCA0MzIgNjUyIDU3MiBDNjU0IDY2MCA1OTAgNzI4IDUxMiA3MjggQzQzNCA3MjggMzcwIDY2MiAzNzIgNTc2IEMzNzQgNTA2IDQxMiA0NzAgNDM4IDQwMiBDNDU2IDQ1NiA0NzAgNDc4IDQ5NCA0OTIgQzQ4NiA0MjAgNDk4IDM1MiA1MzAgMjk2IFoiCiAgICAgICAgZmlsbD0idXJsKCNmbGFtZSkiLz48cGF0aCBkPSJNNTE4IDQzOCBDNTM2IDQ4NiA1OTYgNTIyIDU5NiA2MDIgQzU5NiA2NTQgNTU4IDY5MiA1MTIgNjkyIEM0NjYgNjkyIDQyOCA2NTQgNDI4IDYwNCBDNDI4IDU1OCA0NTIgNTM2IDQ2NiA1MDAgQzQ3NiA1MzAgNDg4IDU0NCA1MDQgNTUyIEM1MDAgNTEyIDUwNCA0NzAgNTE4IDQzOCBaIiBmaWxsPSJ1cmwoI2NvcmUpIi8+PC9nPjwvZz48L3N2Zz4=",
+        "publicKeyAlgAndEncodings": [
+          "cose"
+        ],
+        "schema": 3,
+        "tcDisplay": [],
+        "upv": []
+      },
+      "statusReports": [
+        {
+          "effectiveDate": "2026-12-02",
+          "status": "NOT_FIDO_CERTIFIED"
+        }
+      ],
+      "timeOfLastStatusChange": "2026-12-02"
+    },
+    "metadataStatement": {
+      "aaguid": "92d6c4cf-32de-4a16-840d-32b6d151140e",
+      "attestationRootCertificates": [],
+      "attestationTypes": [
+        "none"
+      ],
+      "authenticationAlgorithms": [
+        "secp256r1_ecdsa_sha256_raw"
+      ],
+      "authenticatorVersion": 1,
+      "description": "EasyFire Vault",
+      "friendlyNames": {
+        "en-US": "EasyFire Vault"
+      },
+      "keyProtection": [
+        "software"
+      ],
+      "legalHeader": "Submission of this statement and retrieval and use of this statement indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/.",
+      "matcherProtection": [
+        "software"
+      ],
+      "multiDeviceCredentialSupport": "implicit",
+      "protocolFamily": "fido2",
+      "providerLogoDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjx0aXRsZT5FYXN5RmlyZSBWYXVsdDwvdGl0bGU+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJ0aWxlIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTgyMTNiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYwODBmIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InJpbSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZDM2YiIvPjxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI2ZmN2ExYSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmMmQ0ZiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJmbGFtZSIgeDE9IjAiIHkxPSIxIiB4Mj0iMCIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmM2EzYSIvPjxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI2ZmOGExZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZTI3YSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJjb3JlIiB4MT0iMCIgeTE9IjEiIHgyPSIwIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZiMTNkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmNGM0Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMjQiIHk9IjI0IiB3aWR0aD0iOTc2IiBoZWlnaHQ9Ijk3NiIgcng9IjIwOCIgZmlsbD0idXJsKCN0aWxlKSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxMiA1MjMpIHNjYWxlKDEuMTMpIHRyYW5zbGF0ZSgtNTEyIC01MjMpIHNrZXdYKC01KSB0cmFuc2xhdGUoNDYgMCkiPjxwYXRoIGQ9Ik01MTIgMTk2IEw3NjggMjc2IFE3ODIgMjgxIDc4MiAyOTYgTDc4MiA1MjAgUTc4MiA3MjggNTEyIDg1MCBRMjQyIDcyOCAyNDIgNTIwIEwyNDIgMjk2IFEyNDIgMjgxIDI1NiAyNzYgWiIKICAgICAgZmlsbD0iIzBiMGYxYyIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9InVybCgjcmltKSIgc3Ryb2tlLXdpZHRoPSI2NCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxnPjxwYXRoIGQ9Ik01MzAgMjk2IEM1NTIgMzgyIDY1MCA0MzIgNjUyIDU3MiBDNjU0IDY2MCA1OTAgNzI4IDUxMiA3MjggQzQzNCA3MjggMzcwIDY2MiAzNzIgNTc2IEMzNzQgNTA2IDQxMiA0NzAgNDM4IDQwMiBDNDU2IDQ1NiA0NzAgNDc4IDQ5NCA0OTIgQzQ4NiA0MjAgNDk4IDM1MiA1MzAgMjk2IFoiCiAgICAgICAgZmlsbD0idXJsKCNmbGFtZSkiLz48cGF0aCBkPSJNNTE4IDQzOCBDNTM2IDQ4NiA1OTYgNTIyIDU5NiA2MDIgQzU5NiA2NTQgNTU4IDY5MiA1MTIgNjkyIEM0NjYgNjkyIDQyOCA2NTQgNDI4IDYwNCBDNDI4IDU1OCA0NTIgNTM2IDQ2NiA1MDAgQzQ3NiA1MzAgNDg4IDU0NCA1MDQgNTUyIEM1MDAgNTEyIDUwNCA0NzAgNTE4IDQzOCBaIiBmaWxsPSJ1cmwoI2NvcmUpIi8+PC9nPjwvZz48L3N2Zz4=",
+      "providerLogoLight": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjx0aXRsZT5FYXN5RmlyZSBWYXVsdDwvdGl0bGU+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJ0aWxlIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTgyMTNiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYwODBmIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InJpbSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZDM2YiIvPjxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI2ZmN2ExYSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmMmQ0ZiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJmbGFtZSIgeDE9IjAiIHkxPSIxIiB4Mj0iMCIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmM2EzYSIvPjxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI2ZmOGExZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZTI3YSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJjb3JlIiB4MT0iMCIgeTE9IjEiIHgyPSIwIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZiMTNkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmNGM0Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMjQiIHk9IjI0IiB3aWR0aD0iOTc2IiBoZWlnaHQ9Ijk3NiIgcng9IjIwOCIgZmlsbD0idXJsKCN0aWxlKSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxMiA1MjMpIHNjYWxlKDEuMTMpIHRyYW5zbGF0ZSgtNTEyIC01MjMpIHNrZXdYKC01KSB0cmFuc2xhdGUoNDYgMCkiPjxwYXRoIGQ9Ik01MTIgMTk2IEw3NjggMjc2IFE3ODIgMjgxIDc4MiAyOTYgTDc4MiA1MjAgUTc4MiA3MjggNTEyIDg1MCBRMjQyIDcyOCAyNDIgNTIwIEwyNDIgMjk2IFEyNDIgMjgxIDI1NiAyNzYgWiIKICAgICAgZmlsbD0iIzBiMGYxYyIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9InVybCgjcmltKSIgc3Ryb2tlLXdpZHRoPSI2NCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxnPjxwYXRoIGQ9Ik01MzAgMjk2IEM1NTIgMzgyIDY1MCA0MzIgNjUyIDU3MiBDNjU0IDY2MCA1OTAgNzI4IDUxMiA3MjggQzQzNCA3MjggMzcwIDY2MiAzNzIgNTc2IEMzNzQgNTA2IDQxMiA0NzAgNDM4IDQwMiBDNDU2IDQ1NiA0NzAgNDc4IDQ5NCA0OTIgQzQ4NiA0MjAgNDk4IDM1MiA1MzAgMjk2IFoiCiAgICAgICAgZmlsbD0idXJsKCNmbGFtZSkiLz48cGF0aCBkPSJNNTE4IDQzOCBDNTM2IDQ4NiA1OTYgNTIyIDU5NiA2MDIgQzU5NiA2NTQgNTU4IDY5MiA1MTIgNjkyIEM0NjYgNjkyIDQyOCA2NTQgNDI4IDYwNCBDNDI4IDU1OCA0NTIgNTM2IDQ2NiA1MDAgQzQ3NiA1MzAgNDg4IDU0NCA1MDQgNTUyIEM1MDAgNTEyIDUwNCA0NzAgNTE4IDQzOCBaIiBmaWxsPSJ1cmwoI2NvcmUpIi8+PC9nPjwvZz48L3N2Zz4=",
+      "publicKeyAlgAndEncodings": [
+        "cose"
+      ],
+      "schema": 3,
+      "tcDisplay": [],
+      "upv": []
+    },
+    "name": "EasyFire Vault"
+  }
+]

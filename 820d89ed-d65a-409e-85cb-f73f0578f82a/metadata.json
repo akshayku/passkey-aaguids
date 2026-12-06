@@ -64,22 +64,22 @@
         "userVerificationDetails": [
           [
             {
-              "userVerificationMethod": "presence_internal"
+              "userVerificationMethod": "passcode_internal"
             },
             {
               "userVerificationMethod": "pattern_internal"
             },
             {
-              "userVerificationMethod": "eyeprint_internal"
-            },
-            {
-              "userVerificationMethod": "passcode_internal"
+              "userVerificationMethod": "presence_internal"
             },
             {
               "userVerificationMethod": "handprint_internal"
             },
             {
               "userVerificationMethod": "faceprint_internal"
+            },
+            {
+              "userVerificationMethod": "eyeprint_internal"
             },
             {
               "userVerificationMethod": "fingerprint_internal"
@@ -170,22 +170,22 @@
       "userVerificationDetails": [
         [
           {
-            "userVerificationMethod": "presence_internal"
+            "userVerificationMethod": "passcode_internal"
           },
           {
             "userVerificationMethod": "pattern_internal"
           },
           {
-            "userVerificationMethod": "eyeprint_internal"
-          },
-          {
-            "userVerificationMethod": "passcode_internal"
+            "userVerificationMethod": "presence_internal"
           },
           {
             "userVerificationMethod": "handprint_internal"
           },
           {
             "userVerificationMethod": "faceprint_internal"
+          },
+          {
+            "userVerificationMethod": "eyeprint_internal"
           },
           {
             "userVerificationMethod": "fingerprint_internal"
