@@ -85,10 +85,10 @@
               "userVerificationMethod": "pattern_internal"
             },
             {
-              "userVerificationMethod": "presence_internal"
+              "userVerificationMethod": "faceprint_internal"
             },
             {
-              "userVerificationMethod": "faceprint_internal"
+              "userVerificationMethod": "presence_internal"
             },
             {
               "userVerificationMethod": "voiceprint_internal"
@@ -189,10 +189,10 @@
             "userVerificationMethod": "pattern_internal"
           },
           {
-            "userVerificationMethod": "presence_internal"
+            "userVerificationMethod": "faceprint_internal"
           },
           {
-            "userVerificationMethod": "faceprint_internal"
+            "userVerificationMethod": "presence_internal"
           },
           {
             "userVerificationMethod": "voiceprint_internal"

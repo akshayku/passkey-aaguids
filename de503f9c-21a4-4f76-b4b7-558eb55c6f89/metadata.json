@@ -1,8 +1,86 @@
 [
   {
-    "description": null,
-    "mds_entry": {},
-    "metadataStatement": {},
-    "name": "Devolutions"
+    "description": "Devolutions supports passkeys, passwords, and OTPs on all platforms",
+    "mds_entry": {
+      "aaguid": "de503f9c-21a4-4f76-b4b7-558eb55c6f89",
+      "metadataStatement": {
+        "aaguid": "de503f9c-21a4-4f76-b4b7-558eb55c6f89",
+        "attestationRootCertificates": [],
+        "attestationTypes": [
+          "none"
+        ],
+        "authenticationAlgorithms": [
+          "ed25519_eddsa_sha512_raw",
+          "rsassa_pkcsv15_sha256_raw",
+          "secp256r1_ecdsa_sha256_der"
+        ],
+        "authenticatorVersion": 1,
+        "description": "Devolutions supports passkeys, passwords, and OTPs on all platforms",
+        "friendlyNames": {
+          "en-US": "Devolutions",
+          "fr-FR": "Devolutions"
+        },
+        "keyProtection": [
+          "software"
+        ],
+        "legalHeader": "Submission of this statement and retrieval and use of this statement indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/.",
+        "matcherProtection": [
+          "software"
+        ],
+        "multiDeviceCredentialSupport": "implicit",
+        "protocolFamily": "fido2",
+        "providerLogoDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MnB4IiBoZWlnaHQ9IjcycHgiIHZpZXdCb3g9IjAgMCA3MiA3MiI+PHRpdGxlPkRldm9sdXRpb25zPC90aXRsZT4JPGRlZnM+CiAgICAgICAgPGZpbHRlciBpZD0iYSIgd2lkdGg9IjIwMCUiIGhlaWdodD0iMjAwJSI+CiAgICAgICAgICAgIDxmZU9mZnNldCByZXN1bHQ9Im9mZk91dCIgaW49IlNvdXJjZUFscGhhIiBkeT0iMi4yIi8+CiAgICAgICAgICAgIDxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImJsdXJPdXQiIGluPSJvZmZPdXQiIHN0ZERldmlhdGlvbj0iMS41Ii8+CiAgICAgICAgICAgIDxmZUNvbG9yTWF0cml4IHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMC40IDAiLz4KICAgICAgICAgICAgPGZlTWVyZ2U+CiAgICAgICAgICAgICAgICA8ZmVNZXJnZU5vZGUvPgogICAgICAgICAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+CiAgICAgICAgICAgIDwvZmVNZXJnZT4KICAgICAgICA8L2ZpbHRlcj4KICAgIDwvZGVmcz4KPHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsdGVyPSJ1cmwoI2EpIiBkPSJNMzEuMDU5LDUuMzk1YzE2Ljg5LTIuNzI3LDMyLjgxNyw4Ljc3MiwzNS41NDUsMjUuNjYyYzIuNzI3LDE2Ljg5LTguNzcyLDMyLjgxNy0yNS42NjIsMzUuNTQ1CglDMjQuMDUxLDY5LjMyOSw4LjEyNCw1Ny44Myw1LjM5Nyw0MC45NEMyLjY3LDI0LjA0OSwxNC4xNjksOC4xMjIsMzEuMDU5LDUuMzk1eiIvPgo8cGF0aCBmaWxsPSIjMDA2OGMzIiBkPSJNNTUuMzY0LDE3LjIwMmMtNS4wNDctNS4xOTctMTEuODAyLTguMTA5LTE5LjAyLTguMmMtNy4xOTEtMC4wOS0xMy45ODUsMi42NjktMTkuMTQ5LDcuNzY4CglDMTEuOTEsMjEuOTg5LDksMjguOTU1LDksMzYuMzkybDAuMDQ0LDEuMjZjMCwxLjE4MSwwLjk2MSwyLjE0MiwyLjE0MiwyLjE0MnMyLjE0MS0wLjk2LDIuMTQyLTIuMTRsMC4wMS0wLjkxMwoJYzAtOS45NDUsOC40NTMtMjAuNTkzLDIxLjAzNS0yMC41OTNjMTMuMTMyLDAsMjEuMjYxLDEwLjcxMiwyMS4yNjEsMjAuNjM3YzAsNS4xNzMtMi4wNjMsOS45MTktNS44MDgsMTMuMzYzCglDNDYuMTcsNTMuNTA5LDQxLjI2LDU1LjM2LDM2LDU1LjM2Yy0zLjEzLDAtNi4yMTktMC43NTUtOC45NTgtMi4xODZsMTguODctOC42ODZjMS4yNjctMC41ODMsMi4xMTUtMS44MSwyLjIxMy0zLjIwMQoJcy0wLjU2OS0yLjcyNS0xLjc1NC0zLjQ4N2wtMTUuNzA2LTguNDE1Yy0wLjU1NC0wLjM1Ny0xLjIxMy0wLjQ3Ny0xLjg1OC0wLjMzN2MtMC42NDQsMC4xMzktMS4xOTUsMC41MjEtMS41NTIsMS4wNzUKCWMtMC43MzcsMS4xNDQtMC40MDYsMi42NzMsMC43MjEsMy4zOTdsOC40NTQsNi45MjNsLTE4LjQxOSw4LjQ3OGMtMS40MjcsMC42NTctMi4yOTgsMi4xLTIuMjE4LDMuNjc1CgljMC4wNDgsMC45NDksMC40OTMsMS44ODQsMS4yNTMsMi42MzRDMjIuMTU4LDYwLjI2OSwyOC44NCw2MywzNS45ODUsNjNjMC40NDUsMCwwLjg5Mi0wLjAxMSwxLjM0MS0wLjAzMgoJYzE0LjE1Ni0wLjY3MywyNS40MzItMTIuMzE1LDI1LjY3MS0yNi41MDVDNjMuMTE4LDI5LjIzNiw2MC40MDcsMjIuMzk2LDU1LjM2NCwxNy4yMDJ6Ii8+Cjwvc3ZnPg==",
+        "providerLogoLight": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MnB4IiBoZWlnaHQ9IjcycHgiIHZpZXdCb3g9IjAgMCA3MiA3MiI+PHRpdGxlPkRldm9sdXRpb25zPC90aXRsZT4JPGRlZnM+CiAgICAgICAgPGZpbHRlciBpZD0iYSIgd2lkdGg9IjIwMCUiIGhlaWdodD0iMjAwJSI+CiAgICAgICAgICAgIDxmZU9mZnNldCByZXN1bHQ9Im9mZk91dCIgaW49IlNvdXJjZUFscGhhIiBkeT0iMi4yIi8+CiAgICAgICAgICAgIDxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImJsdXJPdXQiIGluPSJvZmZPdXQiIHN0ZERldmlhdGlvbj0iMS41Ii8+CiAgICAgICAgICAgIDxmZUNvbG9yTWF0cml4IHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMC40IDAiLz4KICAgICAgICAgICAgPGZlTWVyZ2U+CiAgICAgICAgICAgICAgICA8ZmVNZXJnZU5vZGUvPgogICAgICAgICAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+CiAgICAgICAgICAgIDwvZmVNZXJnZT4KICAgICAgICA8L2ZpbHRlcj4KICAgIDwvZGVmcz4KPHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsdGVyPSJ1cmwoI2EpIiBkPSJNMzEuMDU5LDUuMzk1YzE2Ljg5LTIuNzI3LDMyLjgxNyw4Ljc3MiwzNS41NDUsMjUuNjYyYzIuNzI3LDE2Ljg5LTguNzcyLDMyLjgxNy0yNS42NjIsMzUuNTQ1CglDMjQuMDUxLDY5LjMyOSw4LjEyNCw1Ny44Myw1LjM5Nyw0MC45NEMyLjY3LDI0LjA0OSwxNC4xNjksOC4xMjIsMzEuMDU5LDUuMzk1eiIvPgo8cGF0aCBmaWxsPSIjMDA2OGMzIiBkPSJNNTUuMzY0LDE3LjIwMmMtNS4wNDctNS4xOTctMTEuODAyLTguMTA5LTE5LjAyLTguMmMtNy4xOTEtMC4wOS0xMy45ODUsMi42NjktMTkuMTQ5LDcuNzY4CglDMTEuOTEsMjEuOTg5LDksMjguOTU1LDksMzYuMzkybDAuMDQ0LDEuMjZjMCwxLjE4MSwwLjk2MSwyLjE0MiwyLjE0MiwyLjE0MnMyLjE0MS0wLjk2LDIuMTQyLTIuMTRsMC4wMS0wLjkxMwoJYzAtOS45NDUsOC40NTMtMjAuNTkzLDIxLjAzNS0yMC41OTNjMTMuMTMyLDAsMjEuMjYxLDEwLjcxMiwyMS4yNjEsMjAuNjM3YzAsNS4xNzMtMi4wNjMsOS45MTktNS44MDgsMTMuMzYzCglDNDYuMTcsNTMuNTA5LDQxLjI2LDU1LjM2LDM2LDU1LjM2Yy0zLjEzLDAtNi4yMTktMC43NTUtOC45NTgtMi4xODZsMTguODctOC42ODZjMS4yNjctMC41ODMsMi4xMTUtMS44MSwyLjIxMy0zLjIwMQoJcy0wLjU2OS0yLjcyNS0xLjc1NC0zLjQ4N2wtMTUuNzA2LTguNDE1Yy0wLjU1NC0wLjM1Ny0xLjIxMy0wLjQ3Ny0xLjg1OC0wLjMzN2MtMC42NDQsMC4xMzktMS4xOTUsMC41MjEtMS41NTIsMS4wNzUKCWMtMC43MzcsMS4xNDQtMC40MDYsMi42NzMsMC43MjEsMy4zOTdsOC40NTQsNi45MjNsLTE4LjQxOSw4LjQ3OGMtMS40MjcsMC42NTctMi4yOTgsMi4xLTIuMjE4LDMuNjc1CgljMC4wNDgsMC45NDksMC40OTMsMS44ODQsMS4yNTMsMi42MzRDMjIuMTU4LDYwLjI2OSwyOC44NCw2MywzNS45ODUsNjNjMC40NDUsMCwwLjg5Mi0wLjAxMSwxLjM0MS0wLjAzMgoJYzE0LjE1Ni0wLjY3MywyNS40MzItMTIuMzE1LDI1LjY3MS0yNi41MDVDNjMuMTE4LDI5LjIzNiw2MC40MDcsMjIuMzk2LDU1LjM2NCwxNy4yMDJ6Ii8+Cjwvc3ZnPg==",
+        "publicKeyAlgAndEncodings": [
+          "cose"
+        ],
+        "schema": 3,
+        "tcDisplay": [],
+        "upv": []
+      },
+      "statusReports": [
+        {
+          "effectiveDate": "2026-12-03",
+          "status": "NOT_FIDO_CERTIFIED"
+        }
+      ],
+      "timeOfLastStatusChange": "2026-12-03"
+    },
+    "metadataStatement": {
+      "aaguid": "de503f9c-21a4-4f76-b4b7-558eb55c6f89",
+      "attestationRootCertificates": [],
+      "attestationTypes": [
+        "none"
+      ],
+      "authenticationAlgorithms": [
+        "ed25519_eddsa_sha512_raw",
+        "rsassa_pkcsv15_sha256_raw",
+        "secp256r1_ecdsa_sha256_der"
+      ],
+      "authenticatorVersion": 1,
+      "description": "Devolutions supports passkeys, passwords, and OTPs on all platforms",
+      "friendlyNames": {
+        "en-US": "Devolutions",
+        "fr-FR": "Devolutions"
+      },
+      "keyProtection": [
+        "software"
+      ],
+      "legalHeader": "Submission of this statement and retrieval and use of this statement indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/.",
+      "matcherProtection": [
+        "software"
+      ],
+      "multiDeviceCredentialSupport": "implicit",
+      "protocolFamily": "fido2",
+      "providerLogoDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MnB4IiBoZWlnaHQ9IjcycHgiIHZpZXdCb3g9IjAgMCA3MiA3MiI+PHRpdGxlPkRldm9sdXRpb25zPC90aXRsZT4JPGRlZnM+CiAgICAgICAgPGZpbHRlciBpZD0iYSIgd2lkdGg9IjIwMCUiIGhlaWdodD0iMjAwJSI+CiAgICAgICAgICAgIDxmZU9mZnNldCByZXN1bHQ9Im9mZk91dCIgaW49IlNvdXJjZUFscGhhIiBkeT0iMi4yIi8+CiAgICAgICAgICAgIDxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImJsdXJPdXQiIGluPSJvZmZPdXQiIHN0ZERldmlhdGlvbj0iMS41Ii8+CiAgICAgICAgICAgIDxmZUNvbG9yTWF0cml4IHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMC40IDAiLz4KICAgICAgICAgICAgPGZlTWVyZ2U+CiAgICAgICAgICAgICAgICA8ZmVNZXJnZU5vZGUvPgogICAgICAgICAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+CiAgICAgICAgICAgIDwvZmVNZXJnZT4KICAgICAgICA8L2ZpbHRlcj4KICAgIDwvZGVmcz4KPHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsdGVyPSJ1cmwoI2EpIiBkPSJNMzEuMDU5LDUuMzk1YzE2Ljg5LTIuNzI3LDMyLjgxNyw4Ljc3MiwzNS41NDUsMjUuNjYyYzIuNzI3LDE2Ljg5LTguNzcyLDMyLjgxNy0yNS42NjIsMzUuNTQ1CglDMjQuMDUxLDY5LjMyOSw4LjEyNCw1Ny44Myw1LjM5Nyw0MC45NEMyLjY3LDI0LjA0OSwxNC4xNjksOC4xMjIsMzEuMDU5LDUuMzk1eiIvPgo8cGF0aCBmaWxsPSIjMDA2OGMzIiBkPSJNNTUuMzY0LDE3LjIwMmMtNS4wNDctNS4xOTctMTEuODAyLTguMTA5LTE5LjAyLTguMmMtNy4xOTEtMC4wOS0xMy45ODUsMi42NjktMTkuMTQ5LDcuNzY4CglDMTEuOTEsMjEuOTg5LDksMjguOTU1LDksMzYuMzkybDAuMDQ0LDEuMjZjMCwxLjE4MSwwLjk2MSwyLjE0MiwyLjE0MiwyLjE0MnMyLjE0MS0wLjk2LDIuMTQyLTIuMTRsMC4wMS0wLjkxMwoJYzAtOS45NDUsOC40NTMtMjAuNTkzLDIxLjAzNS0yMC41OTNjMTMuMTMyLDAsMjEuMjYxLDEwLjcxMiwyMS4yNjEsMjAuNjM3YzAsNS4xNzMtMi4wNjMsOS45MTktNS44MDgsMTMuMzYzCglDNDYuMTcsNTMuNTA5LDQxLjI2LDU1LjM2LDM2LDU1LjM2Yy0zLjEzLDAtNi4yMTktMC43NTUtOC45NTgtMi4xODZsMTguODctOC42ODZjMS4yNjctMC41ODMsMi4xMTUtMS44MSwyLjIxMy0zLjIwMQoJcy0wLjU2OS0yLjcyNS0xLjc1NC0zLjQ4N2wtMTUuNzA2LTguNDE1Yy0wLjU1NC0wLjM1Ny0xLjIxMy0wLjQ3Ny0xLjg1OC0wLjMzN2MtMC42NDQsMC4xMzktMS4xOTUsMC41MjEtMS41NTIsMS4wNzUKCWMtMC43MzcsMS4xNDQtMC40MDYsMi42NzMsMC43MjEsMy4zOTdsOC40NTQsNi45MjNsLTE4LjQxOSw4LjQ3OGMtMS40MjcsMC42NTctMi4yOTgsMi4xLTIuMjE4LDMuNjc1CgljMC4wNDgsMC45NDksMC40OTMsMS44ODQsMS4yNTMsMi42MzRDMjIuMTU4LDYwLjI2OSwyOC44NCw2MywzNS45ODUsNjNjMC40NDUsMCwwLjg5Mi0wLjAxMSwxLjM0MS0wLjAzMgoJYzE0LjE1Ni0wLjY3MywyNS40MzItMTIuMzE1LDI1LjY3MS0yNi41MDVDNjMuMTE4LDI5LjIzNiw2MC40MDcsMjIuMzk2LDU1LjM2NCwxNy4yMDJ6Ii8+Cjwvc3ZnPg==",
+      "providerLogoLight": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MnB4IiBoZWlnaHQ9IjcycHgiIHZpZXdCb3g9IjAgMCA3MiA3MiI+PHRpdGxlPkRldm9sdXRpb25zPC90aXRsZT4JPGRlZnM+CiAgICAgICAgPGZpbHRlciBpZD0iYSIgd2lkdGg9IjIwMCUiIGhlaWdodD0iMjAwJSI+CiAgICAgICAgICAgIDxmZU9mZnNldCByZXN1bHQ9Im9mZk91dCIgaW49IlNvdXJjZUFscGhhIiBkeT0iMi4yIi8+CiAgICAgICAgICAgIDxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImJsdXJPdXQiIGluPSJvZmZPdXQiIHN0ZERldmlhdGlvbj0iMS41Ii8+CiAgICAgICAgICAgIDxmZUNvbG9yTWF0cml4IHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMC40IDAiLz4KICAgICAgICAgICAgPGZlTWVyZ2U+CiAgICAgICAgICAgICAgICA8ZmVNZXJnZU5vZGUvPgogICAgICAgICAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+CiAgICAgICAgICAgIDwvZmVNZXJnZT4KICAgICAgICA8L2ZpbHRlcj4KICAgIDwvZGVmcz4KPHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsdGVyPSJ1cmwoI2EpIiBkPSJNMzEuMDU5LDUuMzk1YzE2Ljg5LTIuNzI3LDMyLjgxNyw4Ljc3MiwzNS41NDUsMjUuNjYyYzIuNzI3LDE2Ljg5LTguNzcyLDMyLjgxNy0yNS42NjIsMzUuNTQ1CglDMjQuMDUxLDY5LjMyOSw4LjEyNCw1Ny44Myw1LjM5Nyw0MC45NEMyLjY3LDI0LjA0OSwxNC4xNjksOC4xMjIsMzEuMDU5LDUuMzk1eiIvPgo8cGF0aCBmaWxsPSIjMDA2OGMzIiBkPSJNNTUuMzY0LDE3LjIwMmMtNS4wNDctNS4xOTctMTEuODAyLTguMTA5LTE5LjAyLTguMmMtNy4xOTEtMC4wOS0xMy45ODUsMi42NjktMTkuMTQ5LDcuNzY4CglDMTEuOTEsMjEuOTg5LDksMjguOTU1LDksMzYuMzkybDAuMDQ0LDEuMjZjMCwxLjE4MSwwLjk2MSwyLjE0MiwyLjE0MiwyLjE0MnMyLjE0MS0wLjk2LDIuMTQyLTIuMTRsMC4wMS0wLjkxMwoJYzAtOS45NDUsOC40NTMtMjAuNTkzLDIxLjAzNS0yMC41OTNjMTMuMTMyLDAsMjEuMjYxLDEwLjcxMiwyMS4yNjEsMjAuNjM3YzAsNS4xNzMtMi4wNjMsOS45MTktNS44MDgsMTMuMzYzCglDNDYuMTcsNTMuNTA5LDQxLjI2LDU1LjM2LDM2LDU1LjM2Yy0zLjEzLDAtNi4yMTktMC43NTUtOC45NTgtMi4xODZsMTguODctOC42ODZjMS4yNjctMC41ODMsMi4xMTUtMS44MSwyLjIxMy0zLjIwMQoJcy0wLjU2OS0yLjcyNS0xLjc1NC0zLjQ4N2wtMTUuNzA2LTguNDE1Yy0wLjU1NC0wLjM1Ny0xLjIxMy0wLjQ3Ny0xLjg1OC0wLjMzN2MtMC42NDQsMC4xMzktMS4xOTUsMC41MjEtMS41NTIsMS4wNzUKCWMtMC43MzcsMS4xNDQtMC40MDYsMi42NzMsMC43MjEsMy4zOTdsOC40NTQsNi45MjNsLTE4LjQxOSw4LjQ3OGMtMS40MjcsMC42NTctMi4yOTgsMi4xLTIuMjE4LDMuNjc1CgljMC4wNDgsMC45NDksMC40OTMsMS44ODQsMS4yNTMsMi42MzRDMjIuMTU4LDYwLjI2OSwyOC44NCw2MywzNS45ODUsNjNjMC40NDUsMCwwLjg5Mi0wLjAxMSwxLjM0MS0wLjAzMgoJYzE0LjE1Ni0wLjY3MywyNS40MzItMTIuMzE1LDI1LjY3MS0yNi41MDVDNjMuMTE4LDI5LjIzNiw2MC40MDcsMjIuMzk2LDU1LjM2NCwxNy4yMDJ6Ii8+Cjwvc3ZnPg==",
+      "publicKeyAlgAndEncodings": [
+        "cose"
+      ],
+      "schema": 3,
+      "tcDisplay": [],
+      "upv": []
+    },
+    "name": "Devolutions supports passkeys, passwords, and OTPs on all platforms"
   }
 ]

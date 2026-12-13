@@ -8,14 +8,6 @@
     "name": "HYPR FIDO2 Authenticator"
   },
   {
-    "aaguid": "0132d110-bf4e-4208-a403-ab4f5f12efe5",
-    "name": "FIDO Alliance Sample FIDO2 Authenticator"
-  },
-  {
-    "aaguid": "0132d110-bf4e-4208-a403-dddddddddddd",
-    "name": "FIDO Alliance Sample FIDO2 Authenticator"
-  },
-  {
     "aaguid": "019614a3-2703-7e35-a453-285fd06c5d24",
     "name": "ATLKey Authenticator"
   },
@@ -80,10 +72,6 @@
     "name": "GoldKey Security Token"
   },
   {
-    "aaguid": "0df4e8ce-a409-45f1-9704-c4730ec98362",
-    "name": "SecuGen Unity 20 FIDO2"
-  },
-  {
     "aaguid": "0ea242b4-43c4-4a1b-8b17-dd6d0b6baec6",
     "name": "Keeper"
   },
@@ -92,20 +80,12 @@
     "name": "YubiKey 5 Series with NFC Enhanced PIN (Consumer Profile)"
   },
   {
-    "aaguid": "0ee14a96-3b8f-4bae-b6e8-06c930a9939e",
-    "name": "LEMB Vault"
-  },
-  {
     "aaguid": "0f00cc22-4640-41e7-9585-384ec73ffe9b",
     "name": "Taglio CTAP2.1 BIO"
   },
   {
     "aaguid": "0f083f18-4105-43a8-ad69-24e812e38141",
     "name": "Security Key Series with NFC (Consumer Profile)"
-  },
-  {
-    "aaguid": "0f517e0b-799f-4344-af76-4d3858938054",
-    "name": "HS-KShield FIDO2 Authenticator"
   },
   {
     "aaguid": "0fbb74b5-f1ac-4f14-a0f1-ec39b5edfdae",
@@ -118,10 +98,6 @@
   {
     "aaguid": "1105e4ed-af1d-02ff-ffff-ffffffffffff",
     "name": "Egomet FIDO2 Authenticator for Android"
-  },
-  {
-    "aaguid": "11223344-5566-7788-1122-334455667702",
-    "name": "INFINEON SECORA ID V2 C1"
   },
   {
     "aaguid": "11544c3c-3693-40ba-9dbb-3b8d2b977988",
@@ -146,10 +122,6 @@
   {
     "aaguid": "149a2021-8ef6-4133-96b8-81f8d5b7f1f5",
     "name": "Security Key by Yubico with NFC"
-  },
-  {
-    "aaguid": "1539ad9f-de36-4f15-b1e1-f08f378b7947",
-    "name": "IT Glue Extension"
   },
   {
     "aaguid": "16a5a15d-7244-4563-856d-a5167d8b9783",
@@ -186,10 +158,6 @@
   {
     "aaguid": "1c086528-58d5-f211-823c-356786e36140",
     "name": "Atos CardOS FIDO2"
-  },
-  {
-    "aaguid": "1cef53dd-bffa-4f07-97ac-984b37fe8658",
-    "name": "Solo 2"
   },
   {
     "aaguid": "1d1b4e33-76a1-47fb-97a0-14b10d0933f1",
@@ -244,10 +212,6 @@
     "name": "Feitian ePass FIDO2-NFC Series (CTAP2.1, CTAP2.0, U2F)"
   },
   {
-    "aaguid": "2369d4d0-13ce-48cb-9f26-f7ed8c9a6068",
-    "name": "Solo 2"
-  },
-  {
     "aaguid": "23786452-f02d-4344-87ed-aaf703726881",
     "name": "SafeNet eToken Fusion CC"
   },
@@ -258,10 +222,6 @@
   {
     "aaguid": "24083bcb-3034-4867-99de-a3b52e1d426a",
     "name": "Enterprise Security Key Series with NFC (Consumer Profile)"
-  },
-  {
-    "aaguid": "2435157c-49f3-4090-9200-76dba687b03b",
-    "name": "FidoGo"
   },
   {
     "aaguid": "244eb29e-e090-4e49-81fe-1f20f8d3b8f4",
@@ -304,20 +264,12 @@
     "name": "NEOWAVE WINKEO V2.0"
   },
   {
-    "aaguid": "2c501ae2-069c-4e07-b829-f9738e25260b",
-    "name": "BioThenticate Android FIDO2 Authenticator"
-  },
-  {
     "aaguid": "2cd2f727-f6ca-44da-8f48-5c2e5da000a2",
     "name": "Nitrokey 3 AM"
   },
   {
     "aaguid": "2d3bec26-15ee-4f5d-88b2-53622490270b",
     "name": "HID Crescendo Key V2"
-  },
-  {
-    "aaguid": "2f8e43df-71ff-e11d-bea3-c4ee7003b232",
-    "name": "Thetis Pro FIDO2 Key"
   },
   {
     "aaguid": "2fc0579f-8113-47ea-b116-bb5a8db9202a",
@@ -370,10 +322,6 @@
   {
     "aaguid": "31c3f7ff-bf15-4327-83ec-9336abcbcd34",
     "name": "WinMagic FIDO Eazy - Software"
-  },
-  {
-    "aaguid": "324829d2-1d09-4e7b-942c-5930758f0a21",
-    "name": "Arculus AuthentiKey"
   },
   {
     "aaguid": "33d6d7d0-279f-4ef3-96b3-2d3282f4bde6",
@@ -480,10 +428,6 @@
     "name": "Fobb Security"
   },
   {
-    "aaguid": "444320af-5a96-4ed3-bcbd-8bdc6d713fa6",
-    "name": "uTrust FIDO2 GOV Security Key"
-  },
-  {
     "aaguid": "454e5346-4944-4ffd-6c93-8e9267193e9a",
     "name": "Ensurity ThinC"
   },
@@ -501,10 +445,6 @@
   },
   {
     "aaguid": "46544d5d-8f5d-4db4-89ac-ea8977073fff",
-    "name": "Foongtone FIDO Authenticator"
-  },
-  {
-    "aaguid": "4654718e-4e93-4fc2-bf55-71ddcd0ac866",
     "name": "Foongtone FIDO Authenticator"
   },
   {
@@ -676,10 +616,6 @@
     "name": "Swissbit iShield Key Pro"
   },
   {
-    "aaguid": "5d684cea-941b-4d5c-99fd-61beb53524e0",
-    "name": "Solo 2"
-  },
-  {
     "aaguid": "5df66f62-5b47-43d3-aa1d-a6e31c8dbeb5",
     "name": "Securitag Assembly Group FIDO Authenticator NFC"
   },
@@ -718,10 +654,6 @@
   {
     "aaguid": "62e54e98-c209-4df3-b692-de71bb6a8528",
     "name": "YubiKey 5 FIPS Series with NFC Preview"
-  },
-  {
-    "aaguid": "636f7265-7061-7373-6964-656e74697479",
-    "name": "CorePass"
   },
   {
     "aaguid": "65c97700-f5ef-4d5c-8a42-f30e45ac94b7",
@@ -812,16 +744,8 @@
     "name": "YubiKey Bio Series - Multi-protocol Edition (Enterprise Profile)"
   },
   {
-    "aaguid": "6f1d4a0e-923b-4c57-a815-3e770cd2916b",
-    "name": "Sixora"
-  },
-  {
     "aaguid": "6f706c75-7366-6964-6f2d-70732d303031",
     "name": "OPPO FIDO2 Authenticator"
-  },
-  {
-    "aaguid": "7017a0b3-fb2f-49fc-8c76-f39cf44bb782",
-    "name": "BioThenticate iOS FIDO2 Authenticator"
   },
   {
     "aaguid": "70617373-7761-6c6c-6669-646f32303236",
@@ -872,10 +796,6 @@
     "name": "Edge on Mac"
   },
   {
-    "aaguid": "773557a3-3e65-7999-e7d3-a10df7f79bd1",
-    "name": "LastKey FIDO2 Authenticator"
-  },
-  {
     "aaguid": "773c30d9-5919-4e96-a4f5-db65e95cf890",
     "name": "GSTAG OAK FIDO2 Authenticator"
   },
@@ -910,10 +830,6 @@
   {
     "aaguid": "7c30bcef-f035-4e21-9175-5c985b4b239c",
     "name": "TeamPass"
-  },
-  {
-    "aaguid": "7c38ba90-d033-4d76-8608-6044074c2f28",
-    "name": "7c38ba90-d033-4d76-8608-6044074c2f28"
   },
   {
     "aaguid": "7c596f1a-3e42-4b8d-9a0f-5d2ce1b84493",
@@ -972,10 +888,6 @@
     "name": "Access FIDO"
   },
   {
-    "aaguid": "8652abe9-fbd8-4810-a840-d6fc442a8c2c",
-    "name": "Solo 2"
-  },
-  {
     "aaguid": "8681a073-5f50-4d52-bce4-e21658d207b3",
     "name": "RSA Authenticator 4 for iOS"
   },
@@ -1024,14 +936,6 @@
     "name": "Sentry Enterprises CTAP2 Authenticator"
   },
   {
-    "aaguid": "89fb94b7-06c9-3673-9b7e-30526d968145",
-    "name": "Pico Keys"
-  },
-  {
-    "aaguid": "8be8e097-52eb-4b80-bbe3-35747da2f0db",
-    "name": "The Veridian FIDO2 Biometric Key"
-  },
-  {
     "aaguid": "8c39ee86-7f9a-4a95-9ba3-f6b097e5c2ee",
     "name": "YubiKey Bio Series - FIDO Edition (Enterprise Profile)"
   },
@@ -1060,10 +964,6 @@
     "name": "HID Crescendo 4000 FIPS"
   },
   {
-    "aaguid": "8f3c2d71-5a84-4b9e-a2d7-6c1e9f4b8a30",
-    "name": "8f3c2d71-5a84-4b9e-a2d7-6c1e9f4b8a30"
-  },
-  {
     "aaguid": "9012593f-43e4-4461-a97a-d92777b55d74",
     "name": "VinCSS FIDO2 Fingerprint"
   },
@@ -1086,10 +986,6 @@
   {
     "aaguid": "91ad6b93-264b-4987-8737-3a690cad6917",
     "name": "Token Ring FIDO2 Authenticator"
-  },
-  {
-    "aaguid": "92397114-5441-44bf-86e9-29422e1de32b",
-    "name": "LoginByMe Pro"
   },
   {
     "aaguid": "92d6c4cf-32de-4a16-840d-32b6d151140e",
@@ -1134,10 +1030,6 @@
   {
     "aaguid": "9876631b-d4a0-427f-5773-0ec71c9e0279",
     "name": "Somu Secp256R1 FIDO2 CTAP2 Authenticator"
-  },
-  {
-    "aaguid": "99001b4d-4c81-4590-b115-ed23a6633af1",
-    "name": "Wultra Authenticator WAU1.2"
   },
   {
     "aaguid": "9955a1cd-564c-d388-ad68-9878a27be9f1",
@@ -1248,20 +1140,12 @@
     "name": "KeltKey for Android, passkeys bound to the phone, with every key kept in its StrongBox security chip or trusted execution environment"
   },
   {
-    "aaguid": "a3ee1074-c69c-4286-8b6b-93764136a919",
-    "name": "Thales MultiApp FIDO Authenticator V2.1b"
-  },
-  {
     "aaguid": "a4a2d88e-9796-4356-9164-e2a5a8bd019c",
     "name": "Avast Password Manager"
   },
   {
     "aaguid": "a4e9fc6d-4cbe-4758-b8ba-37598bb5bbaa",
     "name": "Security Key NFC by Yubico"
-  },
-  {
-    "aaguid": "a4fb7f5b-7bf6-43c9-bcc2-40c057ac5b6a",
-    "name": "Coretech FIDO2 Biometric Authenticator"
   },
   {
     "aaguid": "a63ac290-c20f-4048-8e84-f1565222be28",
@@ -1290,10 +1174,6 @@
   {
     "aaguid": "ab7d1767-3fa0-4388-b6c4-feef7a844809",
     "name": "Enterprise Security Key Series with NFC (Enterprise Profile)"
-  },
-  {
-    "aaguid": "aca75bc1-1138-4afa-810c-7c202cea6cef",
-    "name": "FIDO Alliance FIDO2 Authenticator"
   },
   {
     "aaguid": "ad08c78a-4e41-49b9-86a2-ac15b06899e2",
@@ -1342,10 +1222,6 @@
   {
     "aaguid": "b415094c-49d3-4c8b-b3fe-7d0ad28a6bc4",
     "name": "ZTPass SmartAuth"
-  },
-  {
-    "aaguid": "b41fb883-cb3f-4dae-89e9-a30cbe2589fc",
-    "name": "ST FIDO2.1 Testing"
   },
   {
     "aaguid": "b50d5e0a-7f81-4959-9b12-f45407407503",
@@ -1489,7 +1365,7 @@
   },
   {
     "aaguid": "c6249300-12f3-6298-36c6-b7398671e3b7",
-    "name": "c6249300-12f3-6298-36c6-b7398671e3b7"
+    "name": "StarSign FIDO Card 2.3"
   },
   {
     "aaguid": "c6d7e8f9-a0b1-4c2d-8e3f-4a5b6c7d8e9f",
@@ -1632,20 +1508,12 @@
     "name": "Hey Be Safe"
   },
   {
-    "aaguid": "db8b1c59-5fa1-4896-bbf6-3f5fcba46060",
-    "name": "SOFTLOCK FIDO2 Bio version"
-  },
-  {
     "aaguid": "dc5e949d-f939-43b3-9877-a85c7186b753",
     "name": "YubiKey Bio Multi-protocol Edition (Enterprise Profile)"
   },
   {
     "aaguid": "dc76bf7a-aecb-4a62-8079-13ae0a1e51e0",
     "name": "BlindPass"
-  },
-  {
-    "aaguid": "dca09ba7-4992-4be8-9283-ee98cd6fb529",
-    "name": "Wultra Authenticator WAU1.1"
   },
   {
     "aaguid": "dd4ec289-e01d-41c9-bb89-70fa845d4bf2",
@@ -1660,16 +1528,8 @@
     "name": "IDEMIA SOLVO Fly 80 R3 FIDO Card c"
   },
   {
-    "aaguid": "de244d52-5005-4bf9-8f4d-074192ecda80",
-    "name": "Nekos Vault"
-  },
-  {
     "aaguid": "de503f9c-21a4-4f76-b4b7-558eb55c6f89",
     "name": "Devolutions"
-  },
-  {
-    "aaguid": "de6330a6-202c-402c-877e-a02f6371697e",
-    "name": "ID-One Card Go"
   },
   {
     "aaguid": "dee49ee1-11cb-47b6-bed0-8e995e67a0fb",
@@ -1678,10 +1538,6 @@
   {
     "aaguid": "def8ab1a-9f91-44f1-a103-088d8dc7d681",
     "name": "IDEMIA SOLVO Fly 80 R3 FIDO Card e"
-  },
-  {
-    "aaguid": "dfdd64e0-a959-430a-b614-c1e1f4576318",
-    "name": "ID-One Key Go"
   },
   {
     "aaguid": "e1a96183-5016-4f24-b55b-e3ae23614cc6",
@@ -1700,10 +1556,6 @@
     "name": "Deepnet SafeKey/Classic (FP)"
   },
   {
-    "aaguid": "e5015a9a-8dd6-4d6b-8783-abf5dc92f2ed",
-    "name": "MyGlue Extension"
-  },
-  {
     "aaguid": "e50e32f3-02ec-4afb-bdac-7205d12629df",
     "name": "IDEMIA FIDO Card"
   },
@@ -1718,10 +1570,6 @@
   {
     "aaguid": "e86addcd-7711-47e5-b42a-c18257b0bf61",
     "name": "IDCore 3121 Fido"
-  },
-  {
-    "aaguid": "e8817ca6-2ec5-4f62-99d5-f8107f3df193",
-    "name": "e8817ca6-2ec5-4f62-99d5-f8107f3df193"
   },
   {
     "aaguid": "e8b7f4a2-c3d5-e6f7-890a-b1c2d3e4f567",
@@ -1750,10 +1598,6 @@
   {
     "aaguid": "eb7ef748-cbe0-4b40-b8f6-07bd2d592d35",
     "name": "YubiKey 5 CCN Series with NFC (Consumer Profile)"
-  },
-  {
-    "aaguid": "ebdc42b9-f28c-4bd9-965a-972761e6ca2c",
-    "name": "Oci"
   },
   {
     "aaguid": "ec31b4cc-2acc-4b8e-9c01-bade00ccbe26",
@@ -1790,10 +1634,6 @@
   {
     "aaguid": "f2145e86-211e-4931-b874-e22bba7d01cc",
     "name": "ID-One Key"
-  },
-  {
-    "aaguid": "f2434aed-748c-4ac9-9b8e-279044963321",
-    "name": "Keepass2Android"
   },
   {
     "aaguid": "f292cc91-22a8-a7fc-a224-fbf6db11c7c4",

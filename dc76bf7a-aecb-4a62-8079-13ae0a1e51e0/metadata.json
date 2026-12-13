@@ -1,8 +1,80 @@
 [
   {
-    "description": null,
-    "mds_entry": {},
-    "metadataStatement": {},
-    "name": "BlindPass"
+    "description": "BlindPass end-to-end encrypted vault for passwords, passkeys and developer secrets; passkeys sync through the vault in the BlindPass browser extension for Chrome and Firefox",
+    "mds_entry": {
+      "aaguid": "dc76bf7a-aecb-4a62-8079-13ae0a1e51e0",
+      "metadataStatement": {
+        "aaguid": "dc76bf7a-aecb-4a62-8079-13ae0a1e51e0",
+        "attestationRootCertificates": [],
+        "attestationTypes": [
+          "none"
+        ],
+        "authenticationAlgorithms": [
+          "secp256r1_ecdsa_sha256_raw"
+        ],
+        "authenticatorVersion": 1,
+        "description": "BlindPass end-to-end encrypted vault for passwords, passkeys and developer secrets; passkeys sync through the vault in the BlindPass browser extension for Chrome and Firefox",
+        "friendlyNames": {
+          "en-US": "BlindPass"
+        },
+        "keyProtection": [
+          "software"
+        ],
+        "legalHeader": "Submission of this statement and retrieval and use of this statement indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/.",
+        "matcherProtection": [
+          "software"
+        ],
+        "multiDeviceCredentialSupport": "implicit",
+        "protocolFamily": "fido2",
+        "providerLogoDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48dGl0bGU+QmxpbmRQYXNzPC90aXRsZT48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjMEUxNzI2Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzQTQ3IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMjggNTYgUTY0IDkyIDEwMCA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48ZyBzdHJva2U9IiMyREQ0QkYiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNDIgNzUgTDM1IDg5Ii8+PHBhdGggZD0iTTY0IDgxIEw2NCA5NiIvPjxwYXRoIGQ9Ik04NiA3NSBMOTMgODkiLz48L2c+PC9zdmc+",
+        "providerLogoLight": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48dGl0bGU+QmxpbmRQYXNzPC90aXRsZT48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDVEQUUxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMjggNTYgUTY0IDkyIDEwMCA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMEUxNzI2IiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48ZyBzdHJva2U9IiMwRDk0ODgiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNDIgNzUgTDM1IDg5Ii8+PHBhdGggZD0iTTY0IDgxIEw2NCA5NiIvPjxwYXRoIGQ9Ik04NiA3NSBMOTMgODkiLz48L2c+PC9zdmc+",
+        "publicKeyAlgAndEncodings": [
+          "cose"
+        ],
+        "schema": 3,
+        "tcDisplay": [],
+        "upv": []
+      },
+      "statusReports": [
+        {
+          "effectiveDate": "2026-12-04",
+          "status": "NOT_FIDO_CERTIFIED"
+        }
+      ],
+      "timeOfLastStatusChange": "2026-12-04"
+    },
+    "metadataStatement": {
+      "aaguid": "dc76bf7a-aecb-4a62-8079-13ae0a1e51e0",
+      "attestationRootCertificates": [],
+      "attestationTypes": [
+        "none"
+      ],
+      "authenticationAlgorithms": [
+        "secp256r1_ecdsa_sha256_raw"
+      ],
+      "authenticatorVersion": 1,
+      "description": "BlindPass end-to-end encrypted vault for passwords, passkeys and developer secrets; passkeys sync through the vault in the BlindPass browser extension for Chrome and Firefox",
+      "friendlyNames": {
+        "en-US": "BlindPass"
+      },
+      "keyProtection": [
+        "software"
+      ],
+      "legalHeader": "Submission of this statement and retrieval and use of this statement indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/.",
+      "matcherProtection": [
+        "software"
+      ],
+      "multiDeviceCredentialSupport": "implicit",
+      "protocolFamily": "fido2",
+      "providerLogoDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48dGl0bGU+QmxpbmRQYXNzPC90aXRsZT48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjMEUxNzI2Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzQTQ3IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMjggNTYgUTY0IDkyIDEwMCA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48ZyBzdHJva2U9IiMyREQ0QkYiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNDIgNzUgTDM1IDg5Ii8+PHBhdGggZD0iTTY0IDgxIEw2NCA5NiIvPjxwYXRoIGQ9Ik04NiA3NSBMOTMgODkiLz48L2c+PC9zdmc+",
+      "providerLogoLight": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48dGl0bGU+QmxpbmRQYXNzPC90aXRsZT48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDVEQUUxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMjggNTYgUTY0IDkyIDEwMCA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMEUxNzI2IiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48ZyBzdHJva2U9IiMwRDk0ODgiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNDIgNzUgTDM1IDg5Ii8+PHBhdGggZD0iTTY0IDgxIEw2NCA5NiIvPjxwYXRoIGQ9Ik04NiA3NSBMOTMgODkiLz48L2c+PC9zdmc+",
+      "publicKeyAlgAndEncodings": [
+        "cose"
+      ],
+      "schema": 3,
+      "tcDisplay": [],
+      "upv": []
+    },
+    "name": "BlindPass end-to-end encrypted vault for passwords, passkeys and developer secrets; passkeys sync through the vault in the BlindPass browser extension for Chrome and Firefox"
   }
 ]

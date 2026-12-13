@@ -149,11 +149,24 @@
       },
       "statusReports": [
         {
-          "effectiveDate": "2026-11-10",
-          "status": "NOT_FIDO_CERTIFIED"
+          "authenticatorVersion": 262145,
+          "certificateNumber": "FA001202600054",
+          "certificationDescriptor": "GoTrust Idem Card",
+          "certificationPolicyVersion": "1.4.0",
+          "certificationProfiles": [
+            "consumer"
+          ],
+          "certificationRequirementsVersion": "1.5.0",
+          "effectiveDate": "2026-12-04",
+          "status": "FIDO_CERTIFIED_L2"
+        },
+        {
+          "authenticatorVersion": 262145,
+          "effectiveDate": "2026-12-04",
+          "status": "FIDO_CERTIFIED"
         }
       ],
-      "timeOfLastStatusChange": "2026-11-10"
+      "timeOfLastStatusChange": "2026-12-08"
     },
     "metadataStatement": {
       "aaguid": "c6d7e8f9-a0b1-4c2d-8e3f-4a5b6c7d8e9f",

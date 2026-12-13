@@ -1,8 +1,82 @@
 [
   {
-    "description": null,
-    "mds_entry": {},
-    "metadataStatement": {},
+    "description": "1B Pass",
+    "mds_entry": {
+      "aaguid": "1b9a550e-7c3d-4f21-8a6b-2d91e405c37f",
+      "metadataStatement": {
+        "aaguid": "1b9a550e-7c3d-4f21-8a6b-2d91e405c37f",
+        "attestationRootCertificates": [],
+        "attestationTypes": [
+          "none"
+        ],
+        "authenticationAlgorithms": [
+          "secp256r1_ecdsa_sha256_raw"
+        ],
+        "authenticatorVersion": 1,
+        "description": "1B Pass",
+        "friendlyNames": {
+          "en-US": "1B Pass",
+          "es-ES": "1B Pass"
+        },
+        "keyProtection": [
+          "software"
+        ],
+        "legalHeader": "Submission of this statement and retrieval and use of this statement indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/.",
+        "matcherProtection": [
+          "software"
+        ],
+        "multiDeviceCredentialSupport": "implicit",
+        "protocolFamily": "fido2",
+        "providerLogoDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHZpZXdCb3g9IjAgMCAxMDggMTA4Ij48dGl0bGU+MUIgUGFzczwvdGl0bGU+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIHJ4PSIyMiIgZmlsbD0iIzFDMjgzNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0IDU0KSBzY2FsZSgxLjI1KSB0cmFuc2xhdGUoLTU0IC01NC41KSI+PHBhdGggZmlsbD0iIzJCRDRBNiIgZD0iTTU0LDI4LjVMNzQuNSwzNS44VjUxLjVDNzQuNSw2NS4yIDY2LDc1LjIgNTQsODAuNUM0Miw3NS4yIDMzLjUsNjUuMiAzMy41LDUxLjVWMzUuOFoiLz48cGF0aCBmaWxsPSIjMTRBMzdGIiBkPSJNNTQsMjguNUw3NC41LDM1LjhWNTEuNUM3NC41LDY1LjIgNjYsNzUuMiA1NCw4MC41WiIvPjxwYXRoIGZpbGw9IiMwRTEyMTgiIGQ9Ik00OS44LDY0LjVMNTEuNiw1NS43QTYsNiAwIDEgMSA1Ni40LDU1LjdMNTguMiw2NC41WiIvPjwvZz48L3N2Zz4K",
+        "providerLogoLight": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHZpZXdCb3g9IjAgMCAxMDggMTA4Ij48dGl0bGU+MUIgUGFzczwvdGl0bGU+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIHJ4PSIyMiIgZmlsbD0iIzEwMTYxRSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0IDU0KSBzY2FsZSgxLjI1KSB0cmFuc2xhdGUoLTU0IC01NC41KSI+PHBhdGggZmlsbD0iIzJCRDRBNiIgZD0iTTU0LDI4LjVMNzQuNSwzNS44VjUxLjVDNzQuNSw2NS4yIDY2LDc1LjIgNTQsODAuNUM0Miw3NS4yIDMzLjUsNjUuMiAzMy41LDUxLjVWMzUuOFoiLz48cGF0aCBmaWxsPSIjMTRBMzdGIiBkPSJNNTQsMjguNUw3NC41LDM1LjhWNTEuNUM3NC41LDY1LjIgNjYsNzUuMiA1NCw4MC41WiIvPjxwYXRoIGZpbGw9IiMwRTEyMTgiIGQ9Ik00OS44LDY0LjVMNTEuNiw1NS43QTYsNiAwIDEgMSA1Ni40LDU1LjdMNTguMiw2NC41WiIvPjwvZz48L3N2Zz4K",
+        "publicKeyAlgAndEncodings": [
+          "cose"
+        ],
+        "schema": 3,
+        "tcDisplay": [],
+        "upv": []
+      },
+      "statusReports": [
+        {
+          "effectiveDate": "2026-12-03",
+          "status": "NOT_FIDO_CERTIFIED"
+        }
+      ],
+      "timeOfLastStatusChange": "2026-12-03"
+    },
+    "metadataStatement": {
+      "aaguid": "1b9a550e-7c3d-4f21-8a6b-2d91e405c37f",
+      "attestationRootCertificates": [],
+      "attestationTypes": [
+        "none"
+      ],
+      "authenticationAlgorithms": [
+        "secp256r1_ecdsa_sha256_raw"
+      ],
+      "authenticatorVersion": 1,
+      "description": "1B Pass",
+      "friendlyNames": {
+        "en-US": "1B Pass",
+        "es-ES": "1B Pass"
+      },
+      "keyProtection": [
+        "software"
+      ],
+      "legalHeader": "Submission of this statement and retrieval and use of this statement indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/.",
+      "matcherProtection": [
+        "software"
+      ],
+      "multiDeviceCredentialSupport": "implicit",
+      "protocolFamily": "fido2",
+      "providerLogoDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHZpZXdCb3g9IjAgMCAxMDggMTA4Ij48dGl0bGU+MUIgUGFzczwvdGl0bGU+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIHJ4PSIyMiIgZmlsbD0iIzFDMjgzNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0IDU0KSBzY2FsZSgxLjI1KSB0cmFuc2xhdGUoLTU0IC01NC41KSI+PHBhdGggZmlsbD0iIzJCRDRBNiIgZD0iTTU0LDI4LjVMNzQuNSwzNS44VjUxLjVDNzQuNSw2NS4yIDY2LDc1LjIgNTQsODAuNUM0Miw3NS4yIDMzLjUsNjUuMiAzMy41LDUxLjVWMzUuOFoiLz48cGF0aCBmaWxsPSIjMTRBMzdGIiBkPSJNNTQsMjguNUw3NC41LDM1LjhWNTEuNUM3NC41LDY1LjIgNjYsNzUuMiA1NCw4MC41WiIvPjxwYXRoIGZpbGw9IiMwRTEyMTgiIGQ9Ik00OS44LDY0LjVMNTEuNiw1NS43QTYsNiAwIDEgMSA1Ni40LDU1LjdMNTguMiw2NC41WiIvPjwvZz48L3N2Zz4K",
+      "providerLogoLight": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHZpZXdCb3g9IjAgMCAxMDggMTA4Ij48dGl0bGU+MUIgUGFzczwvdGl0bGU+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIHJ4PSIyMiIgZmlsbD0iIzEwMTYxRSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0IDU0KSBzY2FsZSgxLjI1KSB0cmFuc2xhdGUoLTU0IC01NC41KSI+PHBhdGggZmlsbD0iIzJCRDRBNiIgZD0iTTU0LDI4LjVMNzQuNSwzNS44VjUxLjVDNzQuNSw2NS4yIDY2LDc1LjIgNTQsODAuNUM0Miw3NS4yIDMzLjUsNjUuMiAzMy41LDUxLjVWMzUuOFoiLz48cGF0aCBmaWxsPSIjMTRBMzdGIiBkPSJNNTQsMjguNUw3NC41LDM1LjhWNTEuNUM3NC41LDY1LjIgNjYsNzUuMiA1NCw4MC41WiIvPjxwYXRoIGZpbGw9IiMwRTEyMTgiIGQ9Ik00OS44LDY0LjVMNTEuNiw1NS43QTYsNiAwIDEgMSA1Ni40LDU1LjdMNTguMiw2NC41WiIvPjwvZz48L3N2Zz4K",
+      "publicKeyAlgAndEncodings": [
+        "cose"
+      ],
+      "schema": 3,
+      "tcDisplay": [],
+      "upv": []
+    },
     "name": "1B Pass"
   }
 ]
