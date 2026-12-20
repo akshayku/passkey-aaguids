@@ -1,1 +1,1 @@
-Idira
+Idira Identity provider

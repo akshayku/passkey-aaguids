@@ -1,1 +1,1 @@
-TOKEY 3 FIDO
+MARX TOKEY 3 FIDO Security Key - FIDO2 Certified Authenticator

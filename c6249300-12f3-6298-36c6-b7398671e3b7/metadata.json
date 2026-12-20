@@ -142,11 +142,24 @@
       },
       "statusReports": [
         {
-          "effectiveDate": "2026-12-03",
-          "status": "NOT_FIDO_CERTIFIED"
+          "authenticatorVersion": 1,
+          "certificateNumber": "FA001202600049",
+          "certificationDescriptor": "StarSign FIDO Card 2.3",
+          "certificationPolicyVersion": "1.4.1",
+          "certificationProfiles": [
+            "consumer"
+          ],
+          "certificationRequirementsVersion": "1.6.0",
+          "effectiveDate": "2026-11-26",
+          "status": "FIDO_CERTIFIED_L1"
+        },
+        {
+          "authenticatorVersion": 1,
+          "effectiveDate": "2026-11-26",
+          "status": "FIDO_CERTIFIED"
         }
       ],
-      "timeOfLastStatusChange": "2026-12-03"
+      "timeOfLastStatusChange": "2026-12-17"
     },
     "metadataStatement": {
       "aaguid": "c6249300-12f3-6298-36c6-b7398671e3b7",

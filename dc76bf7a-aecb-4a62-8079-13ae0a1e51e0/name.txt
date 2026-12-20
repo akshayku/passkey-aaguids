@@ -1,1 +1,1 @@
-BlindPass
+BlindPass end-to-end encrypted vault for passwords, passkeys and developer secrets; passkeys sync through the vault in the BlindPass browser extension for Chrome and Firefox

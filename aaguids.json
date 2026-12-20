@@ -237,7 +237,7 @@
   },
   {
     "aaguid": "259d813c-53b2-412d-b159-2d95afd343ec",
-    "name": "TOKEY 3 FIDO"
+    "name": "MARX TOKEY 3 FIDO Security Key - FIDO2 Certified Authenticator"
   },
   {
     "aaguid": "260e3021-482d-442d-838c-7edfbe153b7e",
@@ -354,6 +354,10 @@
   {
     "aaguid": "3789da91-f943-46bc-95c3-50ea2012f03a",
     "name": "NEOWAVE Winkeo FIDO2"
+  },
+  {
+    "aaguid": "38d14fa0-876a-4877-b5a8-da2cdc4a8b75",
+    "name": "Passli"
   },
   {
     "aaguid": "39502df1-646d-4e31-81a1-2ef68b324678",
@@ -473,7 +477,7 @@
   },
   {
     "aaguid": "4b8f3c21-9d6e-4a75-b1f2-8c05e7a94d63",
-    "name": "Idira"
+    "name": "Idira Identity provider"
   },
   {
     "aaguid": "4c0cf95d-2f40-43b5-ba42-4c83a11c04ba",
@@ -593,7 +597,7 @@
   },
   {
     "aaguid": "5a76e4b2-7c1f-4d3e-9b9a-8e2f5c1d6a30",
-    "name": "Password Bunny"
+    "name": "Password Bunny password manager with synced passkeys, passwords, and authenticator codes on iOS, macOS, Android, and a Chromium browser extension"
   },
   {
     "aaguid": "5b0e46ba-db02-44ac-b979-ca9b84f5e335",
@@ -685,7 +689,7 @@
   },
   {
     "aaguid": "69700f79-d1fb-472e-bd9b-a3a3b9a9eda0",
-    "name": "Pone Biometrics OFFPAD Authenticator"
+    "name": "OFFPAD+"
   },
   {
     "aaguid": "69840def-9dcf-4632-bf87-6ac2e451b4f5",
@@ -1032,6 +1036,10 @@
     "name": "Somu Secp256R1 FIDO2 CTAP2 Authenticator"
   },
   {
+    "aaguid": "9932fe83-20f3-4b8d-93bb-40efd932b0ad",
+    "name": "HID Crescendo 4000"
+  },
+  {
     "aaguid": "9955a1cd-564c-d388-ad68-9878a27be9f1",
     "name": "StarSign Chase FIDO Card"
   },
@@ -1165,7 +1173,7 @@
   },
   {
     "aaguid": "ab32f0c6-2239-afbb-c470-d2ef4e254db6",
-    "name": "TEST (DUMMY RECORD)"
+    "name": "Legacy devices (Not in production)"
   },
   {
     "aaguid": "ab32f0c6-2239-afbb-c470-d2ef4e254db7",
@@ -1513,7 +1521,7 @@
   },
   {
     "aaguid": "dc76bf7a-aecb-4a62-8079-13ae0a1e51e0",
-    "name": "BlindPass"
+    "name": "BlindPass end-to-end encrypted vault for passwords, passkeys and developer secrets; passkeys sync through the vault in the BlindPass browser extension for Chrome and Firefox"
   },
   {
     "aaguid": "dd4ec289-e01d-41c9-bb89-70fa845d4bf2",
@@ -1554,6 +1562,10 @@
   {
     "aaguid": "e41b42a3-60ac-4afb-8757-a98f2d7f6c9f",
     "name": "Deepnet SafeKey/Classic (FP)"
+  },
+  {
+    "aaguid": "e4e55189-a28f-4573-9b6d-638718060e1b",
+    "name": "HID Crescendo Key V3"
   },
   {
     "aaguid": "e50e32f3-02ec-4afb-bdac-7205d12629df",
@@ -1678,6 +1690,10 @@
   {
     "aaguid": "fa37f553-f9b6-4adb-ac53-8bbb57ebdf0d",
     "name": "Norton Password Manager"
+  },
+  {
+    "aaguid": "fa3fe993-9be6-4913-b5f7-4dcb2d4dfe50",
+    "name": "KeePassFerry"
   },
   {
     "aaguid": "fbefdf68-fe86-0106-213e-4d5fa24cbe2e",

@@ -105,11 +105,24 @@
       },
       "statusReports": [
         {
-          "effectiveDate": "2023-11-06",
-          "status": "NOT_FIDO_CERTIFIED"
+          "authenticatorVersion": 1,
+          "certificateNumber": "FIDO20020230509002",
+          "certificationDescriptor": "InnaITKey PK1110",
+          "certificationPolicyVersion": "1.4.0",
+          "certificationProfiles": [
+            "consumer"
+          ],
+          "certificationRequirementsVersion": "1.5.0",
+          "effectiveDate": "2023-05-09",
+          "status": "FIDO_CERTIFIED_L2"
+        },
+        {
+          "authenticatorVersion": 1,
+          "effectiveDate": "2023-05-09",
+          "status": "FIDO_CERTIFIED"
         }
       ],
-      "timeOfLastStatusChange": "2023-11-06"
+      "timeOfLastStatusChange": "2026-12-17"
     },
     "metadataStatement": {
       "aaguid": "6832d205-75f2-44c7-a864-e868c796d06e",

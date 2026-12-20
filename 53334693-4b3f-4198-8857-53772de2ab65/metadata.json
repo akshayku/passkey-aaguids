@@ -103,6 +103,9 @@
           ],
           [
             {
+              "userVerificationMethod": "presence_internal"
+            },
+            {
               "caDesc": {
                 "base": 10,
                 "blockSlowdown": 0,
@@ -110,20 +113,30 @@
                 "minLength": 4
               },
               "userVerificationMethod": "passcode_external"
-            },
-            {
-              "userVerificationMethod": "presence_internal"
             }
           ]
         ]
       },
       "statusReports": [
         {
-          "effectiveDate": "2023-11-06",
-          "status": "NOT_FIDO_CERTIFIED"
+          "authenticatorVersion": 1,
+          "certificateNumber": "FIDO20020230509004",
+          "certificationDescriptor": "InnaITKey PK1101",
+          "certificationPolicyVersion": "1.4.0",
+          "certificationProfiles": [
+            "consumer"
+          ],
+          "certificationRequirementsVersion": "1.5.0",
+          "effectiveDate": "2026-12-17",
+          "status": "FIDO_CERTIFIED_L2"
+        },
+        {
+          "authenticatorVersion": 1,
+          "effectiveDate": "2026-12-17",
+          "status": "FIDO_CERTIFIED"
         }
       ],
-      "timeOfLastStatusChange": "2023-11-06"
+      "timeOfLastStatusChange": "2026-12-17"
     },
     "metadataStatement": {
       "aaguid": "53334693-4b3f-4198-8857-53772de2ab65",
@@ -225,6 +238,9 @@
         ],
         [
           {
+            "userVerificationMethod": "presence_internal"
+          },
+          {
             "caDesc": {
               "base": 10,
               "blockSlowdown": 0,
@@ -232,9 +248,6 @@
               "minLength": 4
             },
             "userVerificationMethod": "passcode_external"
-          },
-          {
-            "userVerificationMethod": "presence_internal"
           }
         ]
       ]

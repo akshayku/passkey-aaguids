@@ -1,1 +1,1 @@
-Password Bunny
+Password Bunny password manager with synced passkeys, passwords, and authenticator codes on iOS, macOS, Android, and a Chromium browser extension

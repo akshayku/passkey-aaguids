@@ -1,6 +1,6 @@
 [
   {
-    "description": "Single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
+    "description": "Keyholm - single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
     "mds_entry": {
       "aaguid": "69840def-9dcf-4632-bf87-6ac2e451b4f5",
       "metadataStatement": {
@@ -14,7 +14,7 @@
           "ed25519_eddsa_sha512_raw"
         ],
         "authenticatorVersion": 1,
-        "description": "Single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
+        "description": "Keyholm - single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
         "friendlyNames": {
           "en-US": "Keyholm"
         },
@@ -69,7 +69,7 @@
         "ed25519_eddsa_sha512_raw"
       ],
       "authenticatorVersion": 1,
-      "description": "Single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
+      "description": "Keyholm - single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
       "friendlyNames": {
         "en-US": "Keyholm"
       },
@@ -105,6 +105,6 @@
         ]
       ]
     },
-    "name": "Single-device passkeys on secure hardware for Android, using both the secure element and the TEE."
+    "name": "Keyholm - single-device passkeys on secure hardware for Android, using both the secure element and the TEE."
   }
 ]
